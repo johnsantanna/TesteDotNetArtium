@@ -1,0 +1,44 @@
+﻿Parte 1 - Conceitos Rapidos
+
+---------------------------------------
+
+1. Diferenca entre class e record em C# (quando faz sentido usar cada um)?
+
+Resposta:
+- class: uso quando preciso de um comportamento mais complexo (mais mutavel).
+- record: uso geralmente em DTOs, value objects etc (dados geralmente imutaveis).
+
+---------------------------------------
+
+2. No codigo abaixo, o que pode dar errado e como corrigir?
+
+List<string> nomes = null;
+if (nomes.Count > 0)
+    Console.WriteLine(nomes[0]);
+
+Resposta:
+- O codigo pode lancar uma NullReferenceException se nomes for null.
+- Correcao: usar o operador ?. ou inicializar a lista antes de acessar.
+
+---------------------------------------
+
+3. Explique a diferenca entre IEnumerable<T> e List<T>. Quando voce preferiria um ou outro?
+
+Resposta:
+- IEnumerable<T> e uma interface que representa uma colecao de objetos que podem ser enumerados. Geralmente uso para representar qualquer colecao, como arrays, listas, etc.
+- List<T> e uma implementacao concreta de uma colecao que permite acesso por indice, adicao e remocao de elementos. Uso quando preciso manipular uma colecao diretamente.
+
+---------------------------------------
+
+4. O que e DI (Dependency Injection) e por que ela ajuda em testes?
+
+Resposta:
+- DI e um padrao de design que permite a injecao de dependencias em uma classe, em vez de a classe criar suas proprias dependencias.
+
+---------------------------------------
+
+5. Diferenca entre exception tratavel vs falha de validacao (quando lancar exception e quando retornar erro/resultado invalido)?
+
+Resposta:
+- Exception tratavel: situacoes inesperadas que nao podem ser previstas, como falhas na rede/DB.
+- Falha de validacao: situacoes esperadas que podem ocorrer durante a execucao normal do programa, como entrada de dados invalida.

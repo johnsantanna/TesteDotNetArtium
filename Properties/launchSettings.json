@@ -1,0 +1,8 @@
+﻿{
+  "profiles": {
+    "TesteDotNetArtium": {
+      "commandName": "Project",
+      "nativeDebugging": false
+    }
+  }
+}
